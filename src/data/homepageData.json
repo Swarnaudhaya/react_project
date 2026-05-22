@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "h1": "Your World-Class Education Starts in Bangalore",
+    "tagline": "Study at Presidency University, Bangalore — where 50 years of academic excellence meet India's most exciting city.",
+    "description": "Presidency University, Bangalore, is one of India's most ambitious private universities — a place where global thinking, cutting-edge research, and a vibrant campus community come together on a lush 100-acre campus in the heart of India's Silicon Valley. Whether you are arriving from Africa, the Middle East, South-East Asia, Europe, or beyond, you will find a university that is genuinely built to welcome the world.",
+    "ctas": [
+      { "label": "Explore Programmes", "href": "#programmes" },
+      { "label": "How to Apply", "href": "#apply" },
+      { "label": "Contact the OIA", "href": "#faq" }
+    ]
+  },
+
+  "whyChoose": {
+    "heading": "Why Choose Presidency University?",
+    "subheading": "When you choose Presidency University, you are choosing more than a degree. You are choosing a community, a city, and a career advantage that few universities in Asia can match.",
+    "features": [
+      { "id": 1, "icon": "🎓", "text": "100+ undergraduate, postgraduate, and doctoral programmes across 10 Schools" },
+      { "id": 2, "icon": "✅", "text": "Accredited by NAAC and approved by the University Grants Commission (UGC), Government of India" },
+      { "id": 3, "icon": "🏆", "text": "Ranked in NIRF, QS, and Times Higher Education (THE) rankings" },
+      { "id": 4, "icon": "🌍", "text": "Dedicated Office of International Affairs (OIA) with support from application to graduation" },
+      { "id": 5, "icon": "🤝", "text": "International MoU partnerships with universities across the USA, UK, Germany, France, Taiwan, Malaysia, and Japan" },
+      { "id": 6, "icon": "🔁", "text": "3+1+1 dual-qualification pathway — complete your final year and a Master's abroad" },
+      { "id": 7, "icon": "🏠", "text": "Safe, fully-equipped on-campus hostel accommodation for male and female students" },
+      { "id": 8, "icon": "📍", "text": "Located in Bangalore — home to Amazon, Google, Microsoft, Infosys, Wipro, and hundreds more" }
+    ]
+  },
+
+  "programmes": {
+    "heading": "Programmes for Every Ambition",
+    "subheading": "Our academic portfolio spans ten Schools and covers the full spectrum of disciplines that define the modern global economy.",
+    "items": [
+      {
+        "id": 1,
+        "level": "Undergraduate Degrees (UG)",
+        "description": "Choose from a wide range of three- and four-year undergraduate programmes in Engineering and Technology, Computing and Information Science, Management, Commerce, Law, Design and Creative Arts, Media Studies, Liberal Arts and Sciences, and Allied Health Sciences.",
+        "cta": { "label": "View all undergraduate programmes", "href": "#" }
+      },
+      {
+        "id": 2,
+        "level": "Postgraduate Degrees (PG)",
+        "description": "Deepen your expertise or pivot your career with a postgraduate programme taught by industry-experienced faculty. Options include M.Tech, MBA, MCA, LL.M, MA, and M.Sc programmes across technology, management, law, media, and the sciences.",
+        "cta": { "label": "View all postgraduate programmes", "href": "#" }
+      },
+      {
+        "id": 3,
+        "level": "Doctoral Research (PhD)",
+        "description": "Presidency University welcomes outstanding scholars from around the world to join its growing research community. PhD programmes are offered across 19 disciplines, supported by state-of-the-art laboratories and Centres of Excellence.",
+        "cta": { "label": "Explore all the PhD programmes", "href": "#" }
+      },
+      {
+        "id": 4,
+        "level": "International Pathways",
+        "description": "The 3+1+1 progression pathway, student exchange programmes, international internships, and dual degree options allow you to combine your Presidency education with study at partner universities in Europe, Asia, and the Americas.",
+        "cta": { "label": "Explore international programmes", "href": "#" }
+      }
+    ]
+  },
+
+  "campus": {
+    "heading": "A Campus That Feels Like Home",
+    "description": "Our 100-acre green campus in Yelahanka, Bangalore, is more than a place to study — it is a fully self-contained community designed around student life. On-campus hostels for male and female students offer furnished twin and triple rooms, four meals a day, free Wi-Fi, 24-hour security and CCTV, a medical room with overnight nursing staff, and weekend transport to the city.",
+    "highlights": [
+      { "id": 1, "icon": "🍽️", "label": "4 Meals a Day" },
+      { "id": 2, "icon": "📶", "label": "Free Wi-Fi" },
+      { "id": 3, "icon": "🔒", "label": "24-Hour Security" },
+      { "id": 4, "icon": "🏥", "label": "Medical Room" },
+      { "id": 5, "icon": "🎭", "label": "50+ Student Clubs" },
+      { "id": 6, "icon": "🚌", "label": "Weekend City Transport" }
+    ],
+    "clubsNote": "The Department of Student Affairs coordinates over 50 student clubs spanning technology, arts, business, social enterprise, languages, sport, and wellness — with structured activities every Friday throughout the academic year.",
+    "cta": { "label": "Discover Campus Life", "href": "#" }
+  },
+
+  "apply": {
+    "heading": "Your Journey Starts Here",
+    "description": "Applying to Presidency University as an international student is straightforward. Our Office of International Affairs (OIA) guides you through every stage — from choosing your programme and preparing your documents, to securing your Indian Student Visa and settling in on campus. We accept applications for both our July and January intakes.",
+    "subtext": "We welcome students from all academic backgrounds and nationalities — school leavers, graduates, and doctoral researchers alike.",
+    "ctas": [
+      { "label": "How to Apply", "href": "#" },
+      { "label": "Download a Prospectus", "href": "#" },
+      { "label": "Contact the OIA", "href": "#" }
+    ]
+  },
+
+  "faq": {
+    "heading": "Have a Question?",
+    "description": "From visa requirements and tuition fees to hostel allocation and career support, our Frequently Asked Questions page answers the things international students most want to know before they apply.",
+    "cta": { "label": "Read the International Student FAQ", "href": "#" }
+  }
+}
